@@ -66,6 +66,18 @@
 
 <a href="https://serpapi.com/?utm_source=starhistory"><img src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/serpapi/landing.webp" /></a>
 
+### ModelGo
+
+[ModelGo](https://modelgo.ai/?utm_source=star-history) is an enterprise-grade AI model gateway: one API for every major LLM, with workspace isolation, budget controls and usage auditing
+
+<a href="https://modelgo.ai/?utm_source=star-history">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing-dark.webp" />
+   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing.webp" />
+   <img alt="ModelGo" src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing.webp" />
+ </picture>
+</a>
+
 ### pgplex
 
 [pgplex](https://www.pgplex.com/?utm_source=starhistory) is the Postgres toolchain for humans and agents
