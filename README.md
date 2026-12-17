@@ -68,15 +68,9 @@
 
 ### ModelGo
 
-[ModelGo](https://modelgo.ai/?utm_source=star-history) is an enterprise-grade AI model gateway: one API for every major LLM, with workspace isolation, budget controls and usage auditing
+[ModelGo](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme) is an enterprise-grade AI model gateway: one API for every major LLM, with workspace isolation, budget controls and usage auditing
 
-<a href="https://modelgo.ai/?utm_source=star-history">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing-dark.webp" />
-   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing.webp" />
-   <img alt="ModelGo" src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/modelgo/landing.webp" />
- </picture>
-</a>
+[![ModelGo AI model gateway](frontend/public/assets/ft/modelgo/ModelGo-README.png)](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme)
 
 ### pgplex
 
