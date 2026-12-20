@@ -78,6 +78,12 @@
 
 <a href="https://www.pgplex.com/?utm_source=starhistory"><img src="https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/pgplex/landing.webp" /></a>
 
+### SQLBat
+
+[SQLBat](https://sqlbat.com?utm_source=star-history) uses AI code review to flag risky Postgres changes in GitHub pull requests.
+
+[![SQLBat AI code review for Postgres](frontend/public/assets/ft/sqlbat/landing.webp)](https://sqlbat.com?utm_source=star-history)
+
 ## ✨ Features
 
 - **Unique** **`sketch xkcd`** feeling **chart**;
